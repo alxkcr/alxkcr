@@ -35,7 +35,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/alxkcr"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/now-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/now-light.svg"><img alt="now building: my most recently pushed repository" src="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/now-dark.svg" width="100%"></picture></a>
+<a href="https://github.com/alxkcr/dogear"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/now-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/now-light.svg"><img alt="now building: my most recently pushed repository" src="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/now-dark.svg" width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -56,7 +56,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/alxkcr"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/project-1-light.svg"><img alt="pinned project 1" src="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/project-1-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/alxkcr/dogear"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/project-1-light.svg"><img alt="pinned project 1" src="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/project-1-dark.svg" width="49%"></picture></a>
 <a href="https://github.com/alxkcr"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/project-2-light.svg"><img alt="pinned project 2" src="https://raw.githubusercontent.com/alxkcr/alxkcr/readme-studio/project-2-dark.svg" width="49%"></picture></a>
 </p>
 
